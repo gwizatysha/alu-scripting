@@ -4,7 +4,7 @@ import requests
 
 
 def top_ten(subreddit):
-    """Prints the first 10 hot post titles, or None if the subreddit is invalid."""
+    """Prints 10 hot post titles, or None for an invalid subreddit."""
     url = "https://www.reddit.com/r/{}/hot.json".format(subreddit)
     headers = {"User-Agent": "alu-scripting:top_ten:v1.0 (by /u/student)"}
     try:
